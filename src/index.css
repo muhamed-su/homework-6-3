@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #444;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 32px;
+}
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px;
+  border: 1px solid #777;
+  border-radius: 8px;
+  background: #555;
+}
+
+.product-form h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.product-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.product-form input,
+.product-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.product-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.product-form button,
+.product-card button {
+  width: fit-content;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  background: blue;
+}
+
+.products-grid {
+  display: flex;
+  gap: 14px;
+}
+
+.product-card {
+  padding: 16px;
+  border: 1px solid #777;
+  border-radius: 8px;
+  background: #555;
+}
+
+.product-card h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.product-card p {
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.product-card__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.product-card strong {
+  font-size: 18px;
+}
+
+.product-card button {
+  background: red;
+}
+
+.status-text,
+.error-text {
+  padding: 12px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.error-text {
+  color: red;
+}
